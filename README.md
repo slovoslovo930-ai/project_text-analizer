@@ -21,7 +21,7 @@ Text Analyzer is a Python program designed to analyze text and provide useful st
 
 ## Video Presentation
 
-[https://drive.google.com/file/d/1Kup_3m5tl8amPZ2jZrsufRQsAvrUlTAP/view?usp=drive_link]()
+[https://drive.google.com/drive/folders/1NnnDs_-y-nSsNTbmRtxuXkkH7FgAht6H?usp=drive_link]()
 
 ## Author
 Elmirov Elnar AI-25-9
